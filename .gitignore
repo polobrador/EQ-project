@@ -1,0 +1,22 @@
+# Build files
+build/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# JUCE / binaries
+*.vst3
+*.exe
+*.app
